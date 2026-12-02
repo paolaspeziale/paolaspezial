@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paolaspeziale.github.io/sitemap.xml

@@ -1,0 +1,18 @@
+PAOLASPEZIALE — GitHub Pages Upload Instructions
+
+Upload every file and folder from this ZIP directly to the root of:
+paolaspeziale.github.io
+
+The repository root should show:
+- index.html
+- styles.css
+- script.js
+- 404.html
+- sitemap.xml
+- robots.txt
+- .nojekyll
+- assets/
+
+Important:
+Do not upload the entire containing folder as one nested folder.
+index.html must be directly visible in the root of the repository.
